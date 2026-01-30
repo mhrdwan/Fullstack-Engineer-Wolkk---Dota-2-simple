@@ -1,0 +1,4 @@
+/* App specific styles can go here */
+.ant-layout {
+  min-height: 100vh;
+}
